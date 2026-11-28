@@ -34,4 +34,7 @@ Falling + moving right	    1	        -5
       //  rb = GetComponent<Rigidbody2D>(); //initialize the player as rigidBody2D 
     //}
 https://itch.io
-    
+    center	      Centre of the bounding box
+    min	          Minimum coordinates (left, bottom, back)
+    max	          Maximum coordinates (right, top, front)
+    size	        Width, height and depth
